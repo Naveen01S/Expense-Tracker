@@ -1,6 +1,8 @@
 # Expense-Tracker
 🧾 Simple Expense Tracker (Python CLI) A lightweight command-line expense tracker built using pure Python — no external libraries, no database, just clean code and a local file. Perfect for students, minimalists, or anyone who wants to track spending without the clutter.
+
 💡 Features
 - Log expenses by category and amount
 - View total spending and category-wise breakdown
 - Stores data in a simple expenses.txt file
+Simple Expense Tracker (Python CLI) is a no-frills, command-line tool built purely in Python to help users easily manage and analyze daily spending without unnecessary complexity or dependencies. This project is perfect for students, minimalists, or anyone seeking an efficient way to track expenses on a local device using nothing but Python and a text file.Core FeaturesThe tracker enables users to log expenses with a custom category and amount, simply from the command line, making it quick and intuitive to use��.All spending data is stored in an easily readable and editable 'expenses.txt' file, making backups and manual reviews as simple as opening a text document�.The app can instantly display total spending, as well as a category-wise breakdown, letting users understand where their money is going and make smarter budgeting decisions�.No extra Python libraries or databases are used, ensuring setup is hassle-free for anyone with a basic Python installation�.Typical commands let users add new expenses, review all or monthly expenses, and view simple summaries, with clean tabulated output and basic input validation�.The design is intentionally lightweight, fostering both transparency (see all your entries) and privacy (no cloud storage), and serves as a practical example for learning file handling and CLI design in Python
